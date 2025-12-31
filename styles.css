@@ -2,28 +2,30 @@
    VARIABLES & RESET
    ==================================== */
 :root {
-    /* Colors - Natural & Elegant Palette */
-    --primary-color: #b8a398;
-    --primary-dark: #9d8578;
-    --primary-light: #d4c4bb;
-    --secondary-color: #8fa899;
-    --secondary-dark: #6b8a75;
-    --accent-gold: #d4af37;
-    --accent-rose: #e6b8af;
+    /* Colors - Warm & Inviting Palette */
+    --primary-color: #c99b7a;
+    --primary-dark: #a67c5c;
+    --primary-light: #e4cbb8;
+    --secondary-color: #9fb09f;
+    --secondary-dark: #7a9278;
+    --accent-gold: #daa520;
+    --accent-rose: #f4d5c8;
+    --accent-warm: #e89b72;
 
-    /* Neutrals */
+    /* Neutrals - Warmer tones */
     --white: #ffffff;
-    --off-white: #faf8f6;
-    --cream: #f5f1ed;
-    --light-gray: #e8e4e0;
-    --medium-gray: #b8b4b0;
-    --dark-gray: #4a4a4a;
-    --black: #2a2a2a;
+    --off-white: #fdfbf7;
+    --cream: #f9f4ef;
+    --light-gray: #ede7e0;
+    --medium-gray: #b8ada3;
+    --dark-gray: #5a4a42;
+    --black: #3a2f2a;
 
-    /* Gradients */
-    --gradient-primary: linear-gradient(135deg, #b8a398 0%, #d4c4bb 100%);
-    --gradient-secondary: linear-gradient(135deg, #8fa899 0%, #b8c9bd 100%);
-    --gradient-hero: linear-gradient(135deg, rgba(184, 163, 152, 0.95) 0%, rgba(143, 168, 153, 0.9) 100%);
+    /* Gradients - More warmth */
+    --gradient-primary: linear-gradient(135deg, #c99b7a 0%, #e4cbb8 100%);
+    --gradient-secondary: linear-gradient(135deg, #9fb09f 0%, #c4d4c4 100%);
+    --gradient-hero: linear-gradient(135deg, rgba(201, 155, 122, 0.95) 0%, rgba(159, 176, 159, 0.9) 100%);
+    --gradient-warm: linear-gradient(135deg, #f4d5c8 0%, #e89b72 100%);
 
     /* Typography */
     --font-heading: 'Playfair Display', serif;
@@ -37,15 +39,15 @@
     --spacing-xl: 6rem;
 
     /* Borders */
-    --border-radius-sm: 8px;
-    --border-radius-md: 12px;
-    --border-radius-lg: 20px;
+    --border-radius-sm: 12px;
+    --border-radius-md: 16px;
+    --border-radius-lg: 24px;
 
-    /* Shadows */
-    --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.05);
-    --shadow-md: 0 4px 20px rgba(0, 0, 0, 0.08);
-    --shadow-lg: 0 10px 40px rgba(0, 0, 0, 0.12);
-    --shadow-hover: 0 12px 48px rgba(0, 0, 0, 0.15);
+    /* Shadows - Softer */
+    --shadow-sm: 0 2px 12px rgba(201, 155, 122, 0.08);
+    --shadow-md: 0 4px 24px rgba(201, 155, 122, 0.12);
+    --shadow-lg: 0 8px 36px rgba(201, 155, 122, 0.15);
+    --shadow-hover: 0 12px 48px rgba(201, 155, 122, 0.18);
 
     /* Transitions */
     --transition-fast: 0.2s ease;
